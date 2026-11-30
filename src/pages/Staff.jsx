@@ -1,5 +1,4 @@
 import { STAFF } from '../data/mock'
-import StatusBadge from '../components/StatusBadge'
 
 export default function Staff() {
   return (

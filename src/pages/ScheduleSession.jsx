@@ -3,7 +3,6 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import { PATIENTS, STAFF, MACHINES, getRecommendedDuration } from '../data/mock'
 import { useAuth } from '../lib/auth'
 import ConfirmDialog from '../components/ConfirmDialog'
-import { cn } from '../lib/utils'
 
 export default function ScheduleSession() {
   const { user } = useAuth()

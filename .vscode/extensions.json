@@ -1,0 +1,17 @@
+
+{
+  "recommendations": [
+    "ms-python.python",
+    "detachhead.basedpyright",
+    "charliermarsh.ruff",
+    "oxc.oxc-vscode",
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "ms-ossdata.vscode-pgsql",
+    "ms-azuretools.vscode-docker",
+    "eamodio.gitlens",
+    "rangav.vscode-thunder-client",
+    "usernamehw.errorlens",
+    "github.vscode-pull-request-github"
+  ]
+}

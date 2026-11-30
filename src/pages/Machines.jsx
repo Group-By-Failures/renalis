@@ -3,7 +3,6 @@ import { MACHINES } from '../data/mock'
 import StatusBadge from '../components/StatusBadge'
 import ConfirmDialog from '../components/ConfirmDialog'
 import { useAuth } from '../lib/auth'
-import { cn } from '../lib/utils'
 
 export default function Machines() {
   const { hasRole } = useAuth()

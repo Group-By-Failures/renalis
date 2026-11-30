@@ -1,6 +1,6 @@
 import { clsx } from 'clsx'
 import { twMerge } from 'tailwind-merge'
-import { format, formatDistanceStrict, parseISO } from 'date-fns'
+import { format, parseISO } from 'date-fns'
 
 export function cn(...inputs) {
   return twMerge(clsx(inputs))

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useParams, useNavigate, Link } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, AlertTriangle } from 'lucide-react'
-import { SESSIONS, PATIENTS, MACHINES } from '../data/mock'
+import { SESSIONS, PATIENTS } from '../data/mock'
 import ConfirmDialog from '../components/ConfirmDialog'
 import { cn } from '../lib/utils'
 
@@ -112,13 +112,11 @@ export default function StartSession() {
                 label="Infection screening: jaundice reported?"
                 value={assessment.jaundice_reported}
                 onChange={(v) => setAssessment((a) => ({ ...a, jaundice_reported: v }))}
-                yesNo
               />
               <CheckRow
                 label="Recent test results reviewed (HCV, HBV)?"
                 value={assessment.tests_reviewed}
                 onChange={(v) => setAssessment((a) => ({ ...a, tests_reviewed: v }))}
-                yesNo
               />
               <div>
                 <label className="text-sm text-slate-700">Creatinine level (mg/dL)</label>
@@ -134,7 +132,6 @@ export default function StartSession() {
                 label="Can the patient walk?"
                 value={assessment.can_walk}
                 onChange={(v) => setAssessment((a) => ({ ...a, can_walk: v }))}
-                yesNo
               />
               <div>
                 <label className="text-sm text-slate-700">Swelling (fluid) in legs?</label>
@@ -153,13 +150,11 @@ export default function StartSession() {
                 label="Can the patient eat?"
                 value={assessment.can_eat}
                 onChange={(v) => setAssessment((a) => ({ ...a, can_eat: v }))}
-                yesNo
               />
               <CheckRow
                 label="Breathing difficulty (short of breath)?"
                 value={assessment.breathing_difficulty}
                 onChange={(v) => setAssessment((a) => ({ ...a, breathing_difficulty: v }))}
-                yesNo
               />
             </div>
           )}
@@ -289,7 +284,7 @@ export default function StartSession() {
   )
 }
 
-function CheckRow({ label, value, onChange, yesNo }) {
+function CheckRow({ label, value, onChange }) {
   return (
     <div className="flex items-center justify-between gap-4">
       <span className="text-sm text-slate-700">{label}</span>

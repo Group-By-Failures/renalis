@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Plus, RefreshCw } from 'lucide-react'
 import BayCard from '../components/BayCard'
-import StatusBadge from '../components/StatusBadge'
 import { MACHINES, SESSIONS } from '../data/mock'
 import { formatTime, formatDuration } from '../lib/utils'
 
