@@ -1,0 +1,23 @@
+[project]
+name = "renalis-backend"
+version = "0.1.0"
+description = "RENALIS real-time dialysis patient monitoring and early complication warning backend"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "pydantic-settings",
+    "psycopg[binary,pool]",
+    "alembic",
+    "pyjwt",
+    "sqlalchemy>=2.1.9",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx",
+    "ruff",
+    "basedpyright",
+]
